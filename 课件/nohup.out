@@ -1,0 +1,350 @@
+not mini app. 
+version_config_filename :/home/mteltn/.config/QQ/versions/config.json
+app_package_filename :/resources/app/package.json
+config_build_id :51102
+config_base_version :3.2.31-51102
+config_current_version :3.2.34-53644
+app_build_version :
+version_config_filename :/home/mteltn/.config/QQ/versions/config.json
+version_config_filename :/home/mteltn/.config/QQ/versions/config.json
+app_package_filename :/opt/QQ/resources/app/package.json
+app_package_filename :/opt/QQ/resources/app/package.json
+config_build_id :51102
+config_base_version :3.2.31-51102
+config_current_version :3.2.34-53644
+app_build_version :51102
+config_build_id :51102
+config_base_version :3.2.31-51102
+config_current_version :3.2.34-53644
+app_build_version :51102
+[preload] succeeded. /home/mteltn/.config/QQ/versions/3.2.34-53644/major.node
+[preload] succeeded. /home/mteltn/.config/QQ/versions/3.2.34-53644/major.node
+resourcesPath: /opt/QQ/resources
+[9904:1108/131446.189991:ERROR:dbus/object_proxy.cc:573] Failed to call method: org.freedesktop.systemd1.Manager.StartTransientUnit: object_path= /org/freedesktop/systemd1: org.freedesktop.systemd1.UnitExists: Unit app-org.chromium.Chromium-9904.scope was already loaded or has a fragment file.
+[I] <MMKV.cpp:233::initializeMMKV> root dir: /home/mteltn/.config/QQ/global/nt_data/mmkv
+[I] <MemoryFile.cpp:98::open> open fd[0x58], /home/mteltn/.config/QQ/global/nt_data/mmkv/nt_mmkv_o3
+[I] <MemoryFile.cpp:98::open> open fd[0x59], /home/mteltn/.config/QQ/global/nt_data/mmkv/nt_mmkv_o3.crc
+[I] <MMKV_IO.cpp:213::loadMetaInfoAndCheck> meta file [nt_mmkv_o3] has flag [0]
+[I] <MMKV_IO.cpp:87::loadFromFile> loading [nt_mmkv_o3] with 3639 actual size, file size 4096, InterProcess 1, meta info version:4
+[I] <MMKV_IO.cpp:92::loadFromFile> loading [nt_mmkv_o3] with crc 961318725 sequence 3 version 4
+[I] <MMKV_IO.cpp:136::loadFromFile> loaded [nt_mmkv_o3] with 2 key-values
+6a6e288f01ffb6b3a2bf39608262c08892f03c16ff6a61dc619e07edf3d3ccd6
+037baa107489e307a70254fbc184b7ce5f29b3a58b3a78f34900516be3de91b3
+4a0395787f7899aa24746c9fa4ebdf58884e5274317f7411be627a43bbf62cd3
+7b342f07d8db5cc5196c16e0b700b9a60c98aca17334e2e4af63f288a61a3c17
+16d1405d6714a2c49f5502c3a457ddcdce544e1861b6f3b37e71b8d9d7bb9ae7
+827126f4da13eb80d245142d3a4e01c34cb9d4030c064ff443043839d856853d
+b989ecceb12be1a61e11893945263ee015f2a85f0f877e5318d93e6294c9f548
+linux-bugly: init bugly ...
+InitBuglyManager
+SetLogger
+fatalSetup
+GetDllPath: 57
+pub_key_path: /home/mteltn/.config/QQ/versions/3.2.34-53644/pub.key
+[BuglyManager.cpp][InitBuglyManager][212]InitBuglyManager path: /home/mteltn/.config/QQ/crash_files/
+BuglyManager/home/mteltn/.config/QQ/versions/3.2.34-53644/pub.key
+[BuglyService.cpp][registBugly][589]set signal stack
+[BuglyService.cpp][registSignalHandler][520]regist native handler
+registBugly/home/mteltn/.config/QQ/versions/3.2.34-53644/pub.key
+[BuglyService.cpp][setParam][618]setParam, key:appVersion, value:3.2.34-53644..
+setParam/home/mteltn/.config/QQ/versions/3.2.34-53644/pub.key
+StartWithOptions s/home/mteltn/.config/QQ/versions/3.2.34-53644/pub.key
+StartWithOptions e/home/mteltn/.config/QQ/versions/3.2.34-53644/pub.key
+PostDelayedTask s/home/mteltn/.config/QQ/versions/3.2.34-53644/pub.key
+PostDelayedTask e/home/mteltn/.config/QQ/versions/3.2.34-53644/pub.key
+linux-bugly: init bugly done.
+e84354f9dce1896e64367a2c87c6bb7a1f6824b3167cb8fae6fc9342ca706c3d
+c8790f08aa83f4ce79d79dddd707a587d5082a5aae3447a96ec616213f959b60
+4b85b1cd01c5416f8c01391048323030ce0c1e4b2cb9655aad61f3f87f2623d0
+[I] <MMKV.cpp:260::mmkvWithID> prepare to load nt_mmkv_united_config_no_login_v3 (id nt_mmkv_united_config_no_login_v3) from rootPath /home/mteltn/.config/QQ/global/nt_data/mmkv
+[I] <MemoryFile.cpp:98::open> open fd[0xac], /home/mteltn/.config/QQ/global/nt_data/mmkv/nt_mmkv_united_config_no_login_v3
+[I] <MemoryFile.cpp:98::open> open fd[0xad], /home/mteltn/.config/QQ/global/nt_data/mmkv/nt_mmkv_united_config_no_login_v3.crc
+[I] <MMKV_IO.cpp:213::loadMetaInfoAndCheck> meta file [nt_mmkv_united_config_no_login_v3] has flag [0]
+[I] <MMKV_IO.cpp:87::loadFromFile> loading [nt_mmkv_united_config_no_login_v3] with 30481 actual size, file size 32768, InterProcess 1, meta info version:4
+[I] <MMKV_IO.cpp:92::loadFromFile> loading [nt_mmkv_united_config_no_login_v3] with crc 3627229277 sequence 149 version 4
+[I] <MMKV_IO.cpp:136::loadFromFile> loaded [nt_mmkv_united_config_no_login_v3] with 395 key-values
+86a51eb077c759038aa90e5a503395ba1a0d7b19e1a18e757a5263bdc4305289
+[I] <MMKV.cpp:260::mmkvWithID> prepare to load nt_mmkv_flash_transfer (id 2ba463ec706ece13780902447ac1d7cf) from rootPath /home/mteltn/.config/QQ/nt_qq_aac647bb4b56dc716833c25ad142d505/nt_data/mmkv
+[I] <MemoryFile.cpp:98::open> open fd[0xf3], /home/mteltn/.config/QQ/nt_qq_aac647bb4b56dc716833c25ad142d505/nt_data/mmkv/nt_mmkv_flash_transfer
+[I] <MemoryFile.cpp:98::open> open fd[0xf4], /home/mteltn/.config/QQ/nt_qq_aac647bb4b56dc716833c25ad142d505/nt_data/mmkv/nt_mmkv_flash_transfer.crc
+[I] <MMKV_IO.cpp:213::loadMetaInfoAndCheck> meta file [nt_mmkv_flash_transfer] has flag [0]
+[I] <MMKV_IO.cpp:87::loadFromFile> loading [nt_mmkv_flash_transfer] with 784 actual size, file size 4096, InterProcess 0, meta info version:4
+[I] <MMKV_IO.cpp:92::loadFromFile> loading [nt_mmkv_flash_transfer] with crc 1978024543 sequence 19 version 4
+[I] <MMKV_IO.cpp:136::loadFromFile> loaded [nt_mmkv_flash_transfer] with 2 key-values
+[I] <MMKV.cpp:260::mmkvWithID> prepare to load nt_recent_emoji_mmkv (id 267f26ac2542ad2a5d5aa625a9928c69) from rootPath /home/mteltn/.config/QQ/nt_qq_aac647bb4b56dc716833c25ad142d505/nt_data/mmkv
+[I] <MemoryFile.cpp:98::open> open fd[0xf8], /home/mteltn/.config/QQ/nt_qq_aac647bb4b56dc716833c25ad142d505/nt_data/mmkv/nt_recent_emoji_mmkv
+[I] <MemoryFile.cpp:98::open> open fd[0xf9], /home/mteltn/.config/QQ/nt_qq_aac647bb4b56dc716833c25ad142d505/nt_data/mmkv/nt_recent_emoji_mmkv.crc
+[I] <MMKV_IO.cpp:213::loadMetaInfoAndCheck> meta file [nt_recent_emoji_mmkv] has flag [0]
+[I] <MMKV_IO.cpp:87::loadFromFile> loading [nt_recent_emoji_mmkv] with 0 actual size, file size 4096, InterProcess 0, meta info version:4
+[I] <MMKV_IO.cpp:136::loadFromFile> loaded [nt_recent_emoji_mmkv] with 0 key-values
+a4150a05cb4a50001232cbe35868214e9b566c5bd42871a92016a835f2180521
+[I] <MemoryFile.cpp:98::open> open fd[0x106], /home/mteltn/.config/QQ/global/nt_data/mmkv/mmkv.default
+[I] <MemoryFile.cpp:98::open> open fd[0x10e], /home/mteltn/.config/QQ/global/nt_data/mmkv/mmkv.default.crc
+[I] <MMKV_IO.cpp:213::loadMetaInfoAndCheck> meta file [mmkv.default] has flag [0]
+[I] <MMKV_IO.cpp:87::loadFromFile> loading [mmkv.default] with 3748 actual size, file size 4096, InterProcess 0, meta info version:4
+[I] <MMKV_IO.cpp:92::loadFromFile> loading [mmkv.default] with crc 1344476183 sequence 16 version 4
+[I] <MMKV_IO.cpp:136::loadFromFile> loaded [mmkv.default] with 5 key-values
+[I] <MMKV_IO.cpp:516::writeActualSize> [nt_mmkv_united_config_no_login_v3] increase sequence to 150, crc 34674250, actualSize 16043
+[I] <MMKV.cpp:1178::sync> MMKV::sync, SyncFlag = 1
+485e6e0cb0efdb9f2f01841366bd0488d97ad9a68002388f45d285b836dcad3c
+0d433b28ddea5d6b19610af9e65079f68a16c560d891de485e5d417b8d5438c3
+bfa83e0f818718cc42b84a757432eb9cfe7344cfcba331c1b78d73492744df5d
+240da8d354dd224cd7dbe300ccbf9090b53b9fad4acbf02cdb43d52e3ade3252
+ec3c7dbdb2283d902859cfe7c251cfd82d2280ef9dba84be507c1e788a4f1dbf
+4191b7aba452f5193dbc17451e53229154dab146b35461d2701de47b317de928
+0b77d35243e9e4059ded0e77c4197cdc055b80b250403df6bd86c0b8d0f1a551
+9fab98ec54914542dc3fdbbeb45a9cdc58823dfda5b97166d33c6c22a066a8ed
+04bb196c7dba61787cbc315c2b20a14114ce314ff62b4228d22ca5c0be4e084c
+Warning: maxDynamicUniformBuffersPerPipelineLayout artificially reduced from 500000 to 16 to fit dynamic offset allocation limit.
+Warning: maxDynamicStorageBuffersPerPipelineLayout artificially reduced from 500000 to 16 to fit dynamic offset allocation limit.
+[1][61481467]DroppedFrame(1): host_id=2, time=60580444, latest_seq=35, interval=16666
+[1][61481510]DroppedFrame(2): host_id=2, time=60697106, latest_seq=42, interval=16666
+[1][61481531]DroppedFrame(3): host_id=2, time=60813768, latest_seq=49, interval=16666
+[1][61481539]DroppedFrame(4): host_id=2, time=60930430, latest_seq=56, interval=16666
+[1][61481557]DroppedFrame(5): host_id=2, time=61047092, latest_seq=63, interval=16666
+[1][61481565]DroppedFrame(6): host_id=2, time=61163754, latest_seq=70, interval=16666
+[1][61481576]DroppedFrame(7): host_id=2, time=61280416, latest_seq=77, interval=16666
+[1][61481585]DroppedFrame(8): host_id=2, time=61397078, latest_seq=84, interval=16666
+740b96c0e6361dbd044561fb6cfde94db90fb92655956269f54821285ad91966
+cbf5ee3643096b1c764557918e68a8025f3ed49795454757002e6c7dc49c33ad
+58cecf38ea9f9ad768b8d21934f35ec309295cf46379ad47869d3353a7130d94
+[1][62497377]DroppedFrame(9): host_id=2, time=61597070, latest_seq=96, interval=16666
+[1][62497411]DroppedFrame(10): host_id=2, time=61713732, latest_seq=103, interval=16666
+[1][62497419]DroppedFrame(11): host_id=2, time=61830394, latest_seq=110, interval=16666
+[1][62497427]DroppedFrame(12): host_id=2, time=61947056, latest_seq=117, interval=16666
+[1][62497448]DroppedFrame(13): host_id=2, time=62063718, latest_seq=124, interval=16666
+[1][62497460]DroppedFrame(14): host_id=2, time=62180380, latest_seq=131, interval=16666
+[1][62497467]DroppedFrame(15): host_id=2, time=62297042, latest_seq=138, interval=16666
+[1][62497483]DroppedFrame(16): host_id=2, time=62413704, latest_seq=145, interval=16666
+9df050f7ada841baf3d917765330dc79e8cb8f323ccd8fa448ff6573c08542f8
+13:14:56.222 › [1a1b9949908][QQ hotUpdate] ------------ app 启动分界线 ------------
+13:14:56.228 › [1a1b9949908][QQ hotUpdate] hotUpdateApi checkHasMultipleQQ:  false
+13:14:56.229 › [1a1b9949908][QQ hotUpdate] hotUpdateApi clearOldVersions start
+13:14:56.230 › [1a1b9949908][QQ hotUpdate] {
+  "baseVersion": "3.2.31-51102",
+  "curVersion": "3.2.34-53644",
+  "prevVersion": "3.2.33-52892",
+  "onErrorVersions": [],
+  "buildId": "51102",
+  "unzipRetryCount": 0,
+  "readyVersion": "",
+  "readyInstaller": "",
+  "retryTimes": 0,
+  "notarized": false
+}
+13:14:56.230 › [1a1b9949908][QQ hotUpdate] dnsDefaultOrder:verbatim
+13:14:56.232 › [1a1b9949908][QQ hotUpdate] ----- startAutoUpdate curVersion: 3.2.34-53644 -----
+13:14:56.347 › [1a1b9949908][QQ hotUpdate] hotUpdateApi getReadyVersionConfig suc 
+13:14:56.349 › [1a1b9949908][QQ hotUpdate] hotUpdateApi getUpdateStatus:  false
+13:14:56.353 › [1a1b9949908][QQ hotUpdate] hotUpdateApi checkHasMultipleQQ:  false
+13:14:56.354 › [1a1b9949908][QQ hotUpdate] hotUpdateApi start check  3.2.35-54395  IsOnErrorVersion
+13:14:56.354 › [1a1b9949908][QQ hotUpdate] hotUpdateApi checkIsOnErrorVersion result: false
+13:14:56.355 › [1a1b9949908][QQ hotUpdate] [startAutoUpdate] is fullUpdate: false
+13:14:56.385 › [1a1b9949908][QQ hotUpdate] hotUpdateApi checkHasEnoughSpace start /hotUpdate_new/release/linux-x64/3.2.35-54395/c0b82ca2/3.2.35-54395.zip.zip
+13:14:56.386 › [1a1b9949908][QQ hotUpdate] hotUpdateApi checkHasEnoughSpace err {
+  message: 'connect ECONNREFUSED 127.0.0.1:7897',
+  name: 'Error',
+  stack: 'Error: connect ECONNREFUSED 127.0.0.1:7897\n' +
+    '    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)',
+  config: {
+    transitional: {
+      silentJSONParsing: true,
+      forcedJSONParsing: true,
+      clarifyTimeoutError: false
+    },
+    adapter: '[function] function () { [native code] }',
+    transformRequest: [ '[function] function () { [native code] }' ],
+    transformResponse: [ '[function] function () { [native code] }' ],
+    timeout: 0,
+    xsrfCookieName: 'XSRF-TOKEN',
+    xsrfHeaderName: 'X-XSRF-TOKEN',
+    maxContentLength: -1,
+    maxBodyLength: -1,
+    env: { FormData: '[function] function d() { [native code] }' },
+    validateStatus: '[function] function validateStatus() { [native code] }',
+    headers: {
+      Accept: 'application/json, text/plain, */*',
+      'User-Agent': 'axios/0.27.2',
+      host: 'qqpatch.gtimg.cn'
+    },
+    method: 'head',
+    url: 'https://qqpatch.gtimg.cn/hotUpdate_new/release/linux-x64/3.2.35-54395/c0b82ca2/3.2.35-54395.zip.zip'
+  },
+  code: 'ECONNREFUSED',
+  status: null
+}
+13:14:56.389 › [1a1b9949908][QQ hotUpdate] hotUpdateApi getUpdateStatus:  false
+13:14:56.390 › [1a1b9949908][QQ hotUpdate] hotUpdateApi getUpdateStatus:  IDLE
+13:14:56.390 › [1a1b9949908][QQ hotUpdate] hotUpdateApi start check  3.2.35-54395  IsReadyVersion: false
+13:14:56.390 › [1a1b9949908][QQ hotUpdate] hotUpdateApi checkDownloadVersionDirExist is: false  dir: /home/mteltn/.config/QQ/versions/3.2.35-54395
+[1][63514849]DroppedFrame(17): host_id=2, time=62613696, latest_seq=157, interval=16666
+[1][63514881]DroppedFrame(18): host_id=2, time=62730358, latest_seq=164, interval=16666
+[1][63514889]DroppedFrame(19): host_id=2, time=62847020, latest_seq=171, interval=16666
+[1][63514903]DroppedFrame(20): host_id=2, time=62963682, latest_seq=178, interval=16666
+[1][63514911]DroppedFrame(21): host_id=2, time=63080344, latest_seq=185, interval=16666
+[1][63514917]DroppedFrame(22): host_id=2, time=63197006, latest_seq=192, interval=16666
+[1][63514926]DroppedFrame(23): host_id=2, time=63313668, latest_seq=199, interval=16666
+[1][63514933]DroppedFrame(24): host_id=2, time=63430330, latest_seq=206, interval=16666
+865a4357786d2a7d72c28111e11346eb65f64b2ea0c8687ea63af69a1c38e15e
+361312fd8ef0b3c64ba1681711afa388b28665d2b1d5673afc1bacc1555532c3
+13:14:57.463 › [1a1b9949908][QQ hotUpdate] hotUpdateApi deleteNewVersionDir is: false  dir: /home/mteltn/.config/QQ/versions/3.2.35-54395
+13:14:57.465 › [1a1b9949908][QQ hotUpdate] hotUpdateApi clearOldVersions skip, too frequent. lastClearTime: 1794114896223 now: 1794114897465
+13:14:57.466 › [1a1b9949908][QQ hotUpdate] hotUpdateApi start initStatus
+13:14:57.466 › [1a1b9949908][QQ hotUpdate] onStatusChanged status:  IDLE
+13:14:57.466 › [1a1b9949908][QQ hotUpdate] hotUpdateApi start updateInfo:  {
+  packageUrl: '/hotUpdate_new/release/linux-x64/3.2.35-54395/c0b82ca2/3.2.35-54395.zip.zip',
+  fruitadeUrl: '',
+  patchUrl: '/hotUpdate_new/release/linux-x64/3.2.35-54395/c0b82ca2/3.2.34-53644-3.2.35-54395.patch',
+  newVersion: '3.2.35-54395',
+  curVersion: '3.2.34-53644',
+  newVersionPackageMD5: 'd95dc657b5e2c1fc58636f6a7008fcda',
+  useStreamUnzip: true,
+  tryIpv6first: true
+}
+13:14:57.467 › [1a1b9949908][QQ hotUpdate] onUpdateStart updateInfo:  {
+  packageUrl: '/hotUpdate_new/release/linux-x64/3.2.35-54395/c0b82ca2/3.2.35-54395.zip.zip',
+  fruitadeUrl: '',
+  patchUrl: '/hotUpdate_new/release/linux-x64/3.2.35-54395/c0b82ca2/3.2.34-53644-3.2.35-54395.patch',
+  newVersion: '3.2.35-54395',
+  curVersion: '3.2.34-53644',
+  newVersionPackageMD5: 'd95dc657b5e2c1fc58636f6a7008fcda',
+  useStreamUnzip: true,
+  tryIpv6first: true
+}
+13:14:57.467 › [1a1b9949908][QQ hotUpdate] onChainStatusChanged chainName: CHECK_NEW_VERSION_PACKAGE  status:  start
+13:14:57.467 › [1a1b9949908][QQ hotUpdate] onChainStatusChanged chainName: CHECK_NEW_VERSION_PACKAGE  status:  skip
+13:14:57.467 › [1a1b9949908][QQ hotUpdate] onChainStatusChanged chainName: CHECK_NEW_VERSION2ZIP_PACKAGE  status:  start
+13:14:57.468 › [1a1b9949908][QQ hotUpdate] onChainStatusChanged chainName: CHECK_NEW_VERSION2ZIP_PACKAGE  status:  skip
+13:14:57.468 › [1a1b9949908][QQ hotUpdate] onChainStatusChanged chainName: CHECK_PATCH_UPDATE  status:  start
+13:14:57.470 › [1a1b9949908][QQ hotUpdate] log error errorInfo: { type: 'FETCH_URL_FAILED', chainName: 'CHECK_PATCH_UPDATE' }
+13:14:57.470 › [1a1b9949908][QQ hotUpdate] onChainStatusChanged chainName: CHECK_PATCH_UPDATE  status:  skip
+13:14:57.471 › [1a1b9949908][QQ hotUpdate] onChainStatusChanged chainName: CHECK_FRUITADE_UPDATE  status:  start
+13:14:57.471 › [1a1b9949908][QQ hotUpdate] onChainStatusChanged chainName: CHECK_FRUITADE_UPDATE  status:  skip
+13:14:57.471 › [1a1b9949908][QQ hotUpdate] onChainStatusChanged chainName: CHECK_FULL_DOWNLOAD_UPDATE  status:  start
+13:14:57.518 › [1a1b9949908][QQ hotUpdate] addressStatusChanged:  {
+  status: 'start',
+  tryIpv6first: true,
+  ipv6SupportResult: {
+    remoteSupport: true,
+    localAgentSupport: true,
+    tryConnectAddress: '240e:bf:c800:2915::118',
+    timeCostGetAddress: 13,
+    timeCostLocalAgent: 34
+  },
+  retryTimes: 1
+}
+13:14:57.518 › [1a1b9949908][QQ hotUpdate] onStatusChanged status:  DOWNLOADING
+13:14:57.519 › [1a1b9949908][QQ hotUpdate] addressStatusChanged:  {
+  status: 'error',
+  tryIpv6first: true,
+  ipv6SupportResult: {
+    remoteSupport: true,
+    localAgentSupport: true,
+    tryConnectAddress: '240e:bf:c800:2915::118',
+    timeCostGetAddress: 13,
+    timeCostLocalAgent: 34
+  },
+  retryTimes: 1,
+  errorCode: 'ECONNREFUSED'
+}
+13:14:57.519 › [1a1b9949908][QQ hotUpdate] onStatusChanged status:  FAIL
+13:14:57.522 › [1a1b9949908][QQ hotUpdate] log error errorInfo: {
+  type: 'DOWNLOAD_ERROR',
+  error: {
+    message: 'connect ECONNREFUSED 127.0.0.1:7897',
+    name: 'Error',
+    stack: 'Error: connect ECONNREFUSED 127.0.0.1:7897\n' +
+      '    at r.from (/home/mteltn/.config/QQ/versions/3.2.34-53644/application.asar/node-plugin.background.js)\n' +
+      '    at w.<anonymous> (/home/mteltn/.config/QQ/versions/3.2.34-53644/application.asar/node-plugin.background.js)\n' +
+      '    at w.emit (node:events:508:28)\n' +
+      '    at ClientRequest.<anonymous> (/home/mteltn/.config/QQ/versions/3.2.34-53644/application.asar/node-plugin.background.js)\n' +
+      '    at ClientRequest.emit (node:events:508:28)\n' +
+      '    at emitErrorEvent (node:_http_client:108:11)\n' +
+      '    at Socket.socketErrorListener (node:_http_client:575:5)\n' +
+      '    at Socket.emit (node:events:508:28)\n' +
+      '    at emitErrorNT (node:internal/streams/destroy:170:8)\n' +
+      '    at emitErrorCloseNT (node:internal/streams/destroy:129:3)',
+    config: {
+      transitional: [Object],
+      adapter: [Array],
+      transformRequest: [Array],
+      transformResponse: [Array],
+      timeout: 0,
+      xsrfCookieName: 'XSRF-TOKEN',
+      xsrfHeaderName: 'X-XSRF-TOKEN',
+      maxContentLength: -1,
+      maxBodyLength: -1,
+      env: [Object],
+      validateStatus: '[function] function validateStatus() { [native code] }',
+      headers: [Object],
+      httpAgent: [Object],
+      httpsAgent: [Object],
+      method: 'head',
+      url: 'https://qqpatch.gtimg.cn/hotUpdate_new/release/linux-x64/3.2.35-54395/c0b82ca2/3.2.35-54395.zip.zip'
+    },
+    code: 'ECONNREFUSED',
+    status: null
+  },
+  chainName: 'CHECK_FULL_DOWNLOAD_UPDATE'
+}
+13:14:57.527 › [1a1b9949908][QQ hotUpdate] onChainStatusChanged chainName: CHECK_FULL_DOWNLOAD_UPDATE  status:  end
+13:14:57.527 › [1a1b9949908][QQ hotUpdate] onStatusChanged status:  FAIL
+13:14:57.529 › [1a1b9949908][QQ hotUpdate] onUpdateError:  {
+  error: {
+    type: 'DOWNLOAD_ERROR',
+    error: {
+      message: 'connect ECONNREFUSED 127.0.0.1:7897',
+      name: 'Error',
+      stack: 'Error: connect ECONNREFUSED 127.0.0.1:7897\n' +
+        '    at r.from (/home/mteltn/.config/QQ/versions/3.2.34-53644/application.asar/node-plugin.background.js)\n' +
+        '    at w.<anonymous> (/home/mteltn/.config/QQ/versions/3.2.34-53644/application.asar/node-plugin.background.js)\n' +
+        '    at w.emit (node:events:508:28)\n' +
+        '    at ClientRequest.<anonymous> (/home/mteltn/.config/QQ/versions/3.2.34-53644/application.asar/node-plugin.background.js)\n' +
+        '    at ClientRequest.emit (node:events:508:28)\n' +
+        '    at emitErrorEvent (node:_http_client:108:11)\n' +
+        '    at Socket.socketErrorListener (node:_http_client:575:5)\n' +
+        '    at Socket.emit (node:events:508:28)\n' +
+        '    at emitErrorNT (node:internal/streams/destroy:170:8)\n' +
+        '    at emitErrorCloseNT (node:internal/streams/destroy:129:3)',
+      config: [Object],
+      code: 'ECONNREFUSED',
+      status: null
+    },
+    chainName: 'CHECK_FULL_DOWNLOAD_UPDATE'
+  },
+  errorStack: [
+    { type: 'FETCH_URL_FAILED', chainName: 'CHECK_PATCH_UPDATE' },
+    {
+      type: 'DOWNLOAD_ERROR',
+      error: [Object],
+      chainName: 'CHECK_FULL_DOWNLOAD_UPDATE'
+    }
+  ]
+}
+35eb5108f8b3c8293e22aa2f5e7219e20b4ab7171d66ee3e053822ade63bc208
+[BuglyManager.cpp][UploadBugly][107]!!!in UploadBugly.
+[NativeCrashHandler.cpp][getCrashDetailBeanFromRecord][52]!!!! in NativeCrashHandler getCrashDetailBeanFromRecord, open file error!!!,dumpFilePath:/home/mteltn/.config/QQ/crash_files/rqd_record.eup.
+[NativeCrashHandler.cpp][uploadCrashEvent][331]get null crashDetailBean, return!
+[libprotobuf ERROR ../../third_party/protobuf/src/google/protobuf/wire_format_lite.cc:577] String field 'opentelemetry.proto.trace.v1.Span.Event.name' contains invalid UTF-8 data when serializing a protocol buffer. Use the 'bytes' type if you intend to send raw bytes. 
+13fc337ab0b320babae4b54e56af031c90fc4b31eb753b634710ccd3b0d39c5d
+7d4fd3fd847b4436975222be5f63e229151cee67f7b4e22796d44ffa7e00f122
+[libprotobuf ERROR ../../third_party/protobuf/src/google/protobuf/wire_format_lite.cc:577] String field 'opentelemetry.proto.trace.v1.Span.Event.name' contains invalid UTF-8 data when serializing a protocol buffer. Use the 'bytes' type if you intend to send raw bytes. 
+[libprotobuf ERROR ../../third_party/protobuf/src/google/protobuf/wire_format_lite.cc:577] String field 'opentelemetry.proto.trace.v1.Span.Event.name' contains invalid UTF-8 data when serializing a protocol buffer. Use the 'bytes' type if you intend to send raw bytes. 
+[libprotobuf ERROR ../../third_party/protobuf/src/google/protobuf/wire_format_lite.cc:577] String field 'opentelemetry.proto.trace.v1.Span.Event.name' contains invalid UTF-8 data when serializing a protocol buffer. Use the 'bytes' type if you intend to send raw bytes. 
+[libprotobuf ERROR ../../third_party/protobuf/src/google/protobuf/wire_format_lite.cc:577] String field 'opentelemetry.proto.trace.v1.Span.Event.name' contains invalid UTF-8 data when serializing a protocol buffer. Use the 'bytes' type if you intend to send raw bytes. 
+[libprotobuf ERROR ../../third_party/protobuf/src/google/protobuf/wire_format_lite.cc:577] String field 'opentelemetry.proto.trace.v1.Span.Event.name' contains invalid UTF-8 data when serializing a protocol buffer. Use the 'bytes' type if you intend to send raw bytes. 
+[I] <MMKV_IO.cpp:516::writeActualSize> [nt_mmkv_global_misc] increase sequence to 241, crc 1864845540, actualSize 1321
+[I] <MMKV.cpp:1178::sync> MMKV::sync, SyncFlag = 1
+509c9e43a88752871986929ad84bdcfd6eb6a3fdfd2abaab56f702deee03c8dd
+ace377a0aafc365944e396229faa34ccc336dbdf198acd1d20b6ee9e49d0ce07
+[1][108985293]LongTask(0): duration=50ms, container=
+13:16:28.489 › [1a1b9949908][QQ hotUpdate] setLauncherCounts suc 0
+[I] <MMKV.cpp:344::close> close [nt_mmkv_flash_transfer]
+[I] <MMKV.cpp:315::clearMemoryCache> clearMemoryCache [nt_mmkv_flash_transfer]
+[I] <MemoryFile.cpp:104::close> closing fd[0xf3], /home/mteltn/.config/QQ/nt_qq_aac647bb4b56dc716833c25ad142d505/nt_data/mmkv/nt_mmkv_flash_transfer
+[I] <MemoryFile.cpp:104::close> closing fd[0xf4], /home/mteltn/.config/QQ/nt_qq_aac647bb4b56dc716833c25ad142d505/nt_data/mmkv/nt_mmkv_flash_transfer.crc
+[I] <MMKV.cpp:157::~MMKV> destruct [nt_mmkv_flash_transfer]
+dsh web: http://127.0.0.1:3080/?token=zqM3Kz5vPfk4CAYmmJOC_MUsiVgXaS0bb36OYG3owLo
+dsh web: opening the default browser; pass --no-open to disable
+dsh web: http://127.0.0.1:3080/?token=WDeE-djjWYqewuEkp7XUQEOpM5rqz1yNyZOjKQiz4m8
+dsh web: opening the default browser; pass --no-open to disable
